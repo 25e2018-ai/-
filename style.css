@@ -1,0 +1,159 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f7f3;
+    color: #333;
+}
+
+header {
+    background: #299b73;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 15px;
+}
+
+main {
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+.box {
+    background: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #299b73;
+    font-size: 21px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid #e1eee6;
+    padding-bottom: 10px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin: 15px 0 8px;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    background: white;
+}
+
+button {
+    padding: 11px 18px;
+    background: #299b73;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px 3px;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+.cancel-btn {
+    background: #777;
+}
+
+.gomi-card {
+    background: #f2faf5;
+    border-left: 5px solid #299b73;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 8px;
+}
+
+.gomi-card h3 {
+    color: #23835f;
+    margin-bottom: 8px;
+}
+
+.gomi-card p {
+    margin: 7px 0;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+}
+
+.edit-btn {
+    background: #e49b28;
+}
+
+.delete-btn {
+    background: #dc5555;
+}
+
+.today-card {
+    background: #fff8e8;
+    border-left: 5px solid #e8a43b;
+    padding: 15px;
+    margin: 10px 0;
+    border-radius: 8px;
+}
+
+.week-day {
+    padding: 12px;
+    margin: 8px 0;
+    background: #f2faf5;
+    border-radius: 7px;
+}
+
+.week-day h3 {
+    color: #23835f;
+    margin-bottom: 7px;
+}
+
+.empty {
+    color: #888;
+    text-align: center;
+    padding: 20px 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #777;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 23px;
+    }
+
+    .box {
+        padding: 18px;
+    }
+
+    button {
+        margin: 5px 0;
+    }
+}

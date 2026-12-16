@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ゴミ出しカレンダー</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🗑️ ゴミ出しカレンダー</h1>
+    <p>今日・今週のゴミ出し予定を確認しましょう</p>
+</header>
+
+<main>
+
+    <!-- 今日の予定 -->
+    <section class="box">
+        <h2>📅 今日のゴミ出し予定</h2>
+        <p id="todayDate"></p>
+        <div id="todayList"></div>
+    </section>
+
+    <!-- 今週の予定 -->
+    <section class="box">
+        <h2>📆 今週のゴミ出し予定</h2>
+        <div id="weekList"></div>
+    </section>
+
+    <!-- 登録フォーム -->
+    <section class="box">
+        <h2>✏️ ゴミの情報を登録</h2>
+
+        <form id="gomiForm">
+            <input type="hidden" id="editId">
+
+            <label>ゴミの種類</label>
+            <input
+                type="text"
+                id="gomiType"
+                placeholder="例：燃えるゴミ"
+                maxlength="20"
+                required
+            >
+
+            <label>曜日</label>
+            <select id="gomiDay" required>
+                <option value="">曜日を選んでください</option>
+                <option value="月曜日">月曜日</option>
+                <option value="火曜日">火曜日</option>
+                <option value="水曜日">水曜日</option>
+                <option value="木曜日">木曜日</option>
+                <option value="金曜日">金曜日</option>
+                <option value="土曜日">土曜日</option>
+                <option value="日曜日">日曜日</option>
+            </select>
+
+            <label>メモ（任意）</label>
+            <input
+                type="text"
+                id="gomiMemo"
+                placeholder="例：朝8時まで"
+                maxlength="50"
+            >
+
+            <button type="submit" id="saveBtn">登録する</button>
+            <button type="button" id="cancelBtn" hidden>
+                キャンセル
+            </button>
+        </form>
+    </section>
+
+    <!-- ゴミ一覧 -->
+    <section class="box">
+        <h2>📋 登録したゴミの一覧</h2>
+
+        <label>ゴミの種類で検索・絞り込み</label>
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="ゴミの種類を入力してください"
+        >
+
+        <select id="filterDay">
+            <option value="">すべての曜日</option>
+            <option value="月曜日">月曜日</option>
+            <option value="火曜日">火曜日</option>
+            <option value="水曜日">水曜日</option>
+            <option value="木曜日">木曜日</option>
+            <option value="金曜日">金曜日</option>
+            <option value="土曜日">土曜日</option>
+            <option value="日曜日">日曜日</option>
+        </select>
+
+        <div id="gomiList"></div>
+    </section>
+
+</main>
+
+<footer>
+    <p>ゴミ出しカレンダー</p>
+    <p>毎日のゴミ出しを簡単に確認できます。</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
